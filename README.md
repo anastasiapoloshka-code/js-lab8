@@ -172,36 +172,54 @@ PostgreSQL
 Все маршруты управления пользователем защищены Access Token.
 
 ## 8. Структура проекта
+Проект имеет модульную структуру и разделён на клиентскую часть, серверную часть и инфраструктуру.
+```text
 monochrome-user-management/
 │
-├── frontend/
+├── frontend/                   # Клиентская часть
 │   ├── css/
-│   │   └── style.css
+│   │   └── style.css           # Стили интерфейса
 │   ├── js/
-│   │   └── app.js
-│   ├── index.html
+│   │   └── app.js              # Логика приложения
+│   ├── index.html              # Главная HTML-страница
 │   └── README.md
 │
-├── backend/
+├── backend/                    # Серверная часть
 │   ├── prisma/
-│   │   ├── migrations/
-│   │   └── schema.prisma
+│   │   ├── migrations/         # Миграции БД
+│   │   └── schema.prisma       # Модель данных
 │   │
 │   ├── src/
-│   │   ├── config/
-│   │   ├── controllers/
-│   │   ├── middleware/
-│   │   ├── routes/
-│   │   ├── services/
-│   │   └── server.js
+│   │   ├── config/             # Конфигурация БД
+│   │   ├── controllers/        # Обработчики запросов
+│   │   ├── middleware/         # Проверка авторизации
+│   │   ├── routes/             # API-маршруты
+│   │   ├── services/           # Бизнес-логика
+│   │   └── server.js           # Точка входа
 │   │
 │   ├── .env.example
 │   └── package.json
 │
-├── docker-compose.yml
-├── .env.example
-├── .gitignore
-└── README.md
+├── docs/                       # Документация проекта
+│
+├── docker-compose.yml          # Конфигурация инфраструктуры
+├── .env.example                # Шаблон переменных окружения
+├── .gitignore                  # Исключения Git
+└── README.md                   # Основная документация
+```
+
+### Назначение основных компонентов
+
+| Компонент | Назначение |
+|---|---|
+| frontend | Пользовательский интерфейс |
+| backend | Серверная логика и REST API |
+| prisma | Модели данных и миграции |
+| controllers | Обработка HTTP-запросов |
+| services | Бизнес-логика приложения |
+| middleware | Проверка доступа к защищённым маршрутам |
+| docker-compose.yml | Запуск инфраструктуры |
+| docs | Документация и материалы проекта |
 
 ## 9. Установка и запуск
 
