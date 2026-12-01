@@ -1,0 +1,1115 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>VICE CITY — Personal Identity</title>
+
+    <meta name="description"
+          content="VICE CITY — Personal Identity Management System">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap"
+          rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<div class="app-shell">
+
+    <!-- TOP NAVIGATION -->
+
+    <header class="topbar">
+
+        <a href="#" class="brand">
+            <span class="brand-symbol">V</span>
+            <span>VICE<span class="brand-slash"> / IDENTITY</span></span>
+        </a>
+
+        <div class="topbar-right">
+
+            <div class="system-status">
+                <span class="status-dot"></span>
+                SYSTEM ONLINE
+            </div>
+
+            <span class="topbar-version">
+                PERSONAL PLATFORM / 2026
+            </span>
+
+        </div>
+
+    </header>
+
+
+    <main>
+
+        <!-- ================================= -->
+        <!-- 01. REGISTRATION                  -->
+        <!-- ================================= -->
+
+        <section id="register-page" class="page auth-page">
+
+            <div class="auth-layout">
+
+                <div class="auth-intro">
+
+                    <div class="eyebrow">
+                        WELCOME TO VICE CITY
+                    </div>
+
+                    <h1>
+                        CREATE YOUR<br>
+                        <span class="accent-text">IDENTITY.</span>
+                    </h1>
+
+                    <p class="intro-description">
+                        Your account. Your space. Your rules.
+
+                        Создайте личный аккаунт и получите
+                        доступ к управлению своей цифровой
+                        идентичностью.
+                    </p>
+
+                    <div class="intro-bottom">
+                        <span>VICE CITY / FLORIDA</span>
+                        <span>EST. 2026</span>
+                    </div>
+
+                </div>
+
+
+                <div class="form-panel">
+
+                    <div class="panel-heading">
+
+                        <div>
+                            <span class="section-number">
+                                01 — REGISTRATION
+                            </span>
+
+                            <h2>NEW ACCOUNT</h2>
+
+                            <p>
+                                Create your personal profile
+                            </p>
+                        </div>
+
+                        <span class="step-counter">
+                            01 / 04
+                        </span>
+
+                    </div>
+
+
+                    <form id="register-form">
+
+                        <div class="form-row">
+
+                            <div class="field">
+
+                                <label for="firstName">
+                                    FIRST NAME
+                                </label>
+
+                                <input
+                                    type="text"
+                                    id="firstName"
+                                    placeholder="Анастасия"
+                                    autocomplete="given-name"
+                                    required
+                                >
+
+                            </div>
+
+
+                            <div class="field">
+
+                                <label for="lastName">
+                                    LAST NAME
+                                </label>
+
+
+<input
+                                    type="text"
+                                    id="lastName"
+                                    placeholder="Пологова"
+                                    autocomplete="family-name"
+                                    required
+                                >
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="field">
+
+                            <label for="email">
+                                EMAIL ADDRESS
+                            </label>
+
+                            <input
+                                type="email"
+                                id="email"
+                                placeholder="name@example.com"
+                                autocomplete="email"
+                                required
+                            >
+
+                        </div>
+
+
+                        <div class="field">
+
+                            <label for="phone">
+                                PHONE NUMBER
+                            </label>
+
+                            <input
+                                type="tel"
+                                id="phone"
+                                placeholder="+7 999 123-45-67"
+                                autocomplete="tel"
+                                required
+                            >
+
+                        </div>
+
+
+                        <div class="form-row">
+
+                            <div class="field">
+
+                                <label for="password">
+                                    PASSWORD
+                                </label>
+
+                                <input
+                                    type="password"
+                                    id="password"
+                                    placeholder="Minimum 6 characters"
+                                    minlength="6"
+                                    autocomplete="new-password"
+                                    required
+                                >
+
+                            </div>
+
+
+                            <div class="field">
+
+                                <label for="confirmPassword">
+                                    CONFIRM PASSWORD
+                                </label>
+
+                                <input
+                                    type="password"
+                                    id="confirmPassword"
+                                    placeholder="Repeat password"
+                                    autocomplete="new-password"
+                                    required
+                                >
+
+                            </div>
+
+                        </div>
+
+
+                        <label class="checkbox-line">
+
+                            <input
+                                type="checkbox"
+                                id="terms"
+                                required
+                            >
+
+                            <span>
+                                Я согласна с условиями использования
+                            </span>
+
+                        </label>
+
+
+                        <button
+                            type="submit"
+                            class="primary-button"
+                        >
+                            GET STARTED
+                            <span>↗</span>
+                        </button>
+
+
+                        <p
+                            id="register-message"
+                            class="form-message"
+                            aria-live="polite"
+                        ></p>
+
+                    </form>
+
+
+                    <div class="form-footer">
+
+                        Already have an account?
+
+                        <button
+                            type="button"
+                            class="text-button"
+                            id="show-login"
+                        >
+                            SIGN IN
+                        </button>
+
+                    </div>
+
+
+</div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================================= -->
+        <!-- 02. VERIFICATION                  -->
+        <!-- ================================= -->
+
+        <section
+            id="verification-page"
+            class="page auth-page hidden"
+        >
+
+            <div class="auth-layout">
+
+                <div class="auth-intro">
+
+                    <div class="eyebrow">
+                        02 / VERIFY YOUR IDENTITY
+                    </div>
+
+                    <h1>
+                        VERIFY YOUR<br>
+                        <span class="accent-text">IDENTITY.</span>
+                    </h1>
+
+                    <p class="intro-description">
+                        Almost there.
+
+                        Подтвердите электронную почту
+                        и номер телефона, чтобы завершить
+                        создание аккаунта.
+                    </p>
+
+                    <div class="intro-bottom">
+                        <span>SECURE ACCESS</span>
+                        <span>02 / 04</span>
+                    </div>
+
+                </div>
+
+
+                <div class="form-panel">
+
+                    <div class="panel-heading">
+
+                        <div>
+                            <span class="section-number">
+                                02 — VERIFICATION
+                            </span>
+
+                            <h2>VERIFY CONTACTS</h2>
+
+                            <p>
+                                Confirm your contact information
+                            </p>
+                        </div>
+
+                        <span class="step-counter">
+                            02 / 04
+                        </span>
+
+                    </div>
+
+
+                    <form id="verification-form">
+
+
+                        <!-- EMAIL VERIFICATION -->
+
+                        <div class="verification-block">
+
+                            <div class="verification-title">
+
+                                <span class="verification-icon">
+                                    ✉
+                                </span>
+
+                                <div>
+                                    <strong>EMAIL ADDRESS</strong>
+
+                                    <p id="verification-email">
+                                        —
+                                    </p>
+                                </div>
+
+                                <span class="verification-tag">
+                                    EMAIL
+                                </span>
+
+                            </div>
+
+
+                            <div class="field">
+
+                                <label for="emailCode">
+                                    EMAIL VERIFICATION CODE
+                                </label>
+
+                                <input
+                                    type="text"
+                                    id="emailCode"
+                                    inputmode="numeric"
+                                    placeholder="Enter verification code"
+                                    required
+                                >
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- PHONE VERIFICATION -->
+
+                        <div class="verification-block">
+
+                            <div class="verification-title">
+
+                                <span class="verification-icon">
+                                    ☎
+                                </span>
+
+                                <div>
+                                    <strong>PHONE NUMBER</strong>
+
+                                    <p id="verification-phone">
+                                        —
+                                    </p>
+                                </div>
+
+                                <span class="verification-tag">
+                                    SMS
+                                </span>
+
+                            </div>
+
+
+                            <div class="field">
+
+
+<label for="phoneCode">
+                                    SMS VERIFICATION CODE
+                                </label>
+
+                                <input
+                                    type="text"
+                                    id="phoneCode"
+                                    inputmode="numeric"
+                                    placeholder="Enter SMS code"
+                                    required
+                                >
+
+                            </div>
+
+                        </div>
+
+
+                        <button
+                            type="submit"
+                            class="primary-button"
+                        >
+                            VERIFY & CONTINUE
+                            <span>↗</span>
+                        </button>
+
+
+                        <p
+                            id="verification-message"
+                            class="form-message"
+                            aria-live="polite"
+                        ></p>
+
+                    </form>
+
+
+                    <div class="form-footer">
+
+                        <button
+                            type="button"
+                            class="text-button"
+                            id="back-to-register"
+                        >
+                            ← BACK TO REGISTRATION
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================================= -->
+        <!-- 03. LOGIN                         -->
+        <!-- ================================= -->
+
+        <section
+            id="login-page"
+            class="page auth-page hidden"
+        >
+
+            <div class="auth-layout">
+
+                <div class="auth-intro">
+
+                    <div class="eyebrow">
+                        03 / ACCOUNT ACCESS
+                    </div>
+
+                    <h1>
+                        WELCOME<br>
+                        <span class="accent-text">BACK.</span>
+                    </h1>
+
+                    <p class="intro-description">
+                        Your city. Your account. Your space.
+
+                        Войдите в систему, чтобы продолжить
+                        управление своим профилем.
+                    </p>
+
+                    <div class="intro-bottom">
+                        <span>PRIVATE ACCESS</span>
+                        <span>03 / 04</span>
+                    </div>
+
+                </div>
+
+
+                <div class="form-panel">
+
+                    <div class="panel-heading">
+
+                        <div>
+                            <span class="section-number">
+                                03 — AUTHORIZATION
+                            </span>
+
+                            <h2>ACCOUNT ACCESS</h2>
+
+                            <p>
+                                Enter your account credentials
+                            </p>
+                        </div>
+
+                        <span class="step-counter">
+                            03 / 04
+                        </span>
+
+                    </div>
+
+
+                    <form id="login-form">
+
+                        <div class="field">
+
+                            <label for="loginEmail">
+                                EMAIL ADDRESS
+                            </label>
+
+                            <input
+                                type="email"
+                                id="loginEmail"
+                                placeholder="name@example.com"
+                                autocomplete="username"
+                                required
+                            >
+
+                        </div>
+
+
+                        <div class="field">
+
+                            <label for="loginPassword">
+                                PASSWORD
+                            </label>
+
+
+<input
+                                type="password"
+                                id="loginPassword"
+                                placeholder="Enter your password"
+                                autocomplete="current-password"
+                                required
+                            >
+
+                        </div>
+
+
+                        <button
+                            type="submit"
+                            class="primary-button"
+                        >
+                            SIGN IN
+                            <span>↗</span>
+                        </button>
+
+
+                        <p
+                            id="login-message"
+                            class="form-message"
+                            aria-live="polite"
+                        ></p>
+
+                    </form>
+
+
+                    <div class="form-footer">
+
+                        Don't have an account?
+
+                        <button
+                            type="button"
+                            class="text-button"
+                            id="show-register"
+                        >
+                            CREATE ACCOUNT
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================================= -->
+        <!-- 04. USER DASHBOARD                -->
+        <!-- ================================= -->
+
+        <section
+            id="dashboard-page"
+            class="page hidden"
+        >
+
+
+            <!-- SIDEBAR -->
+
+            <aside class="sidebar">
+
+                <a href="#" class="brand sidebar-brand">
+
+                    <span class="brand-symbol">V</span>
+
+                    <span>
+                        VICE<span class="brand-slash">
+                            / IDENTITY
+                        </span>
+                    </span>
+
+                </a>
+
+
+                <div class="sidebar-label">
+                    PERSONAL SPACE
+                </div>
+
+
+                <nav class="sidebar-nav">
+
+                    <button
+                        class="nav-button active"
+                        data-tab="profile-tab"
+                        type="button"
+                    >
+                        <span class="nav-index">01</span>
+                        PROFILE
+                    </button>
+
+
+                    <button
+                        class="nav-button"
+                        data-tab="security-tab"
+                        type="button"
+                    >
+                        <span class="nav-index">02</span>
+                        SECURITY
+                    </button>
+
+                </nav>
+
+
+                <!-- USER INFO -->
+
+                <div class="sidebar-bottom">
+
+                    <div class="sidebar-user">
+
+                        <div
+                            class="mini-avatar"
+                            id="sidebar-avatar"
+                        >
+                            V
+                        </div>
+
+                        <div>
+
+                            <strong id="sidebar-name">
+                                USER ACCOUNT
+                            </strong>
+
+                            <span>
+                                PERSONAL MEMBER
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+                    <button
+                        id="logout-button"
+                        class="logout-button"
+                        type="button"
+                    >
+                        ↗ LOG OUT
+                    </button>
+
+                </div>
+
+            </aside>
+
+
+            <!-- MAIN DASHBOARD -->
+
+            <div class="dashboard-main">
+
+
+                <!-- HEADER -->
+
+                <header class="dashboard-header">
+
+                    <div>
+
+                        <div class="eyebrow">
+                            VICE CITY / PERSONAL SPACE
+                        </div>
+
+                        <h1>MY ACCOUNT</h1>
+
+
+</div>
+
+
+                    <div class="header-meta">
+
+                        <span class="status-dot"></span>
+
+                        ACCOUNT ACTIVE
+
+                    </div>
+
+                </header>
+
+
+                <!-- ================================= -->
+                <!-- PROFILE TAB                       -->
+                <!-- ================================= -->
+
+                <div
+                    id="profile-tab"
+                    class="tab-content"
+                >
+
+                    <div class="section-heading">
+
+                        <div class="section-number">
+                            01 — PERSONAL DETAILS
+                        </div>
+
+                        <h2>PROFILE INFORMATION</h2>
+
+                        <p>
+                            Manage your personal information
+                        </p>
+
+                    </div>
+
+
+                    <!-- PROFILE OVERVIEW -->
+
+                    <div class="profile-overview">
+
+                        <div
+                            class="profile-avatar"
+                            id="profile-avatar"
+                        >
+                            V
+                        </div>
+
+
+                        <div class="profile-identity">
+
+                            <h3 id="dashboard-fullname">
+                                USER NAME
+                            </h3>
+
+                            <p id="dashboard-email">
+                                user@example.com
+                            </p>
+
+                        </div>
+
+
+                        <span class="account-badge">
+                            ● ACCOUNT ACTIVE
+                        </span>
+
+                    </div>
+
+
+                    <!-- PERSONAL INFORMATION -->
+
+                    <div class="dashboard-card">
+
+                        <div class="card-heading">
+
+                            <div>
+                                <h3>PERSONAL INFORMATION</h3>
+
+                                <p>
+                                    Update your account details
+                                </p>
+                            </div>
+
+                            <span class="card-index">
+                                DATA / 01
+                            </span>
+
+                        </div>
+
+
+                        <form id="profile-form">
+
+                            <div class="form-row">
+
+                                <div class="field">
+
+                                    <label for="profileFirstName">
+                                        FIRST NAME
+                                    </label>
+
+                                    <input
+                                        type="text"
+                                        id="profileFirstName"
+                                        required
+                                    >
+
+                                </div>
+
+
+                                <div class="field">
+
+                                    <label for="profileLastName">
+                                        LAST NAME
+                                    </label>
+
+                                    <input
+                                        type="text"
+                                        id="profileLastName"
+                                        required
+                                    >
+
+                                </div>
+
+                            </div>
+
+
+                            <div class="field">
+
+                                <label for="profileEmail">
+                                    EMAIL ADDRESS
+                                </label>
+
+                                <input
+                                    type="email"
+                                    id="profileEmail"
+                                    disabled
+                                >
+
+                            </div>
+
+
+                            <div class="field">
+
+
+<label for="profilePhone">
+                                    PHONE NUMBER
+                                </label>
+
+                                <input
+                                    type="tel"
+                                    id="profilePhone"
+                                    required
+                                >
+
+                            </div>
+
+
+                            <button
+                                type="submit"
+                                class="primary-button compact-button"
+                            >
+                                SAVE CHANGES
+                                <span>↗</span>
+                            </button>
+
+
+                            <p
+                                id="profile-message"
+                                class="form-message"
+                                aria-live="polite"
+                            ></p>
+
+                        </form>
+
+                    </div>
+
+                </div>
+
+
+                <!-- ================================= -->
+                <!-- SECURITY TAB                     -->
+                <!-- ================================= -->
+
+                <div
+                    id="security-tab"
+                    class="tab-content hidden"
+                >
+
+                    <div class="section-heading">
+
+                        <div class="section-number">
+                            02 — SECURITY CENTER
+                        </div>
+
+                        <h2>ACCOUNT SECURITY</h2>
+
+                        <p>
+                            Manage access and protect your account
+                        </p>
+
+                    </div>
+
+
+                    <!-- CONTACT STATUS -->
+
+                    <div class="dashboard-card">
+
+                        <div class="card-heading">
+
+                            <div>
+                                <h3>VERIFIED CONTACTS</h3>
+
+                                <p>
+                                    Your account verification status
+                                </p>
+                            </div>
+
+                            <span class="card-index">
+                                STATUS / 02
+                            </span>
+
+                        </div>
+
+
+                        <div class="security-row">
+
+                            <div>
+                                <strong>EMAIL ADDRESS</strong>
+
+                                <p id="security-email">—</p>
+                            </div>
+
+                            <span
+                                id="email-status"
+                                class="status-label"
+                            >
+                                NOT VERIFIED
+                            </span>
+
+                        </div>
+
+
+                        <div class="security-row">
+
+                            <div>
+                                <strong>PHONE NUMBER</strong>
+
+                                <p id="security-phone">—</p>
+                            </div>
+
+                            <span
+                                id="phone-status"
+                                class="status-label"
+                            >
+                                NOT VERIFIED
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- PASSWORD CONTROL -->
+
+                    <div class="dashboard-card">
+
+                        <div class="card-heading">
+
+                            <div>
+                                <h3>PASSWORD CONTROL</h3>
+
+                                <p>
+                                    Update your account password
+                                </p>
+                            </div>
+
+                            <span class="card-index">
+                                ACCESS / 03
+                            </span>
+
+                        </div>
+
+
+                        <form id="password-form">
+
+                            <div class="field">
+
+
+<label for="currentPassword">
+                                    CURRENT PASSWORD
+                                </label>
+
+                                <input
+                                    type="password"
+                                    id="currentPassword"
+                                    autocomplete="current-password"
+                                    required
+                                >
+
+                            </div>
+
+
+                            <div class="field">
+
+                                <label for="newPassword">
+                                    NEW PASSWORD
+                                </label>
+
+                                <input
+                                    type="password"
+                                    id="newPassword"
+                                    minlength="6"
+                                    autocomplete="new-password"
+                                    required
+                                >
+
+                            </div>
+
+
+                            <div class="field">
+
+                                <label for="repeatNewPassword">
+                                    CONFIRM NEW PASSWORD
+                                </label>
+
+                                <input
+                                    type="password"
+                                    id="repeatNewPassword"
+                                    autocomplete="new-password"
+                                    required
+                                >
+
+                            </div>
+
+
+                            <button
+                                type="submit"
+                                class="primary-button compact-button"
+                            >
+                                UPDATE PASSWORD
+                                <span>↗</span>
+                            </button>
+
+
+                            <p
+                                id="security-message"
+                                class="form-message"
+                                aria-live="polite"
+                            ></p>
+
+                        </form>
+
+                    </div>
+
+                </div>
+
+
+                <!-- FOOTER -->
+
+                <footer class="dashboard-footer">
+
+                    <span>
+                        VICE CITY / PERSONAL IDENTITY SYSTEM
+                    </span>
+
+                    <span>
+                        VERSION 1.0.0
+                    </span>
+
+                </footer>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- NOTIFICATION CONTAINER -->
+
+    <div
+        id="toast-container"
+        class="toast-container"
+        aria-live="polite"
+    ></div>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script src="js/app.js"></script>
+
+</div>
+
+</body>
+</html>
