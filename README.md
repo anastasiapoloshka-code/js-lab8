@@ -91,7 +91,8 @@ Backend (Node.js / Express)
      | Prisma ORM
      v
 PostgreSQL
-...## 5. Структура базы данных
+
+## 5. Структура базы данных
 
 Для хранения информации используется PostgreSQL.
 
@@ -171,37 +172,56 @@ PostgreSQL
 Все маршруты управления пользователем защищены Access Token.
 
 ## 8. Структура проекта
+Проект имеет модульную структуру и разделён на клиентскую часть, серверную часть и инфраструктуру.
+```text
 monochrome-user-management/
 │
-├── frontend/
+├── frontend/                   # Клиентская часть
 │   ├── css/
-│   │   └── style.css
+│   │   └── style.css           # Стили интерфейса
 │   ├── js/
-│   │   └── app.js
-│   ├── index.html
+│   │   └── app.js              # Логика приложения
+│   ├── index.html              # Главная HTML-страница
 │   └── README.md
 │
-├── backend/
+├── backend/                    # Серверная часть
 │   ├── prisma/
-│   │   ├── migrations/
-│   │   └── schema.prisma
+│   │   ├── migrations/         # Миграции БД
+│   │   └── schema.prisma       # Модель данных
 │   │
 │   ├── src/
-│   │   ├── config/
-│   │   ├── controllers/
-│   │   ├── middleware/
-│   │   ├── routes/
-│   │   ├── services/
-│   │   └── server.js
+│   │   ├── config/             # Конфигурация БД
+│   │   ├── controllers/        # Обработчики запросов
+│   │   ├── middleware/         # Проверка авторизации
+│   │   ├── routes/             # API-маршруты
+│   │   ├── services/           # Бизнес-логика
+│   │   └── server.js           # Точка входа
 │   │
 │   ├── .env.example
 │   └── package.json
 │
-├── docker-compose.yml
-├── .env.example
-├── .gitignore
-└── README.md
-...## 9. Установка и запуск
+├── docs/                       # Документация проекта
+│
+├── docker-compose.yml          # Конфигурация инфраструктуры
+├── .env.example                # Шаблон переменных окружения
+├── .gitignore                  # Исключения Git
+└── README.md                   # Основная документация
+```
+
+### Назначение основных компонентов
+
+| Компонент | Назначение |
+|---|---|
+| frontend | Пользовательский интерфейс |
+| backend | Серверная логика и REST API |
+| prisma | Модели данных и миграции |
+| controllers | Обработка HTTP-запросов |
+| services | Бизнес-логика приложения |
+| middleware | Проверка доступа к защищённым маршрутам |
+| docker-compose.yml | Запуск инфраструктуры |
+| docs | Документация и материалы проекта |
+
+## 9. Установка и запуск
 
 ### Требования
 - Node.js;
@@ -213,7 +233,8 @@ monochrome-user-management/
 git clone https://github.com/anastasiapoloshka-code/monochrome-user-management.git
 
 cd monochrome-user-management
-...### 9.2. Настройка окружения
+
+### 9.2. Настройка окружения
 
 Создать локальные файлы конфигурации:
 cp .env.example .env
@@ -226,15 +247,18 @@ cp backend/.env.example backend/.env
 docker compose up -d
 ...Проверить состояние контейнеров:
 docker compose ps
-...### 9.4. Установка Backend
+
+### 9.4. Установка Backend
 cd backend
 npm install
-...### 9.5. Подготовка базы данных
+
+### 9.5. Подготовка базы данных
 npx prisma migrate deploy
 npx prisma generate
-...### 9.6. Запуск Backend
+
+### 9.6. Запуск Backend
 npm run dev
-...API доступен по адресу:
+API доступен по адресу:
 
 http://localhost:3000
 
