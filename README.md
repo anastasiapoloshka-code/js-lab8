@@ -91,7 +91,8 @@ Backend (Node.js / Express)
      | Prisma ORM
      v
 PostgreSQL
-...## 5. Структура базы данных
+
+## 5. Структура базы данных
 
 Для хранения информации используется PostgreSQL.
 
@@ -201,7 +202,8 @@ monochrome-user-management/
 ├── .env.example
 ├── .gitignore
 └── README.md
-...## 9. Установка и запуск
+
+## 9. Установка и запуск
 
 ### Требования
 - Node.js;
@@ -213,7 +215,8 @@ monochrome-user-management/
 git clone https://github.com/anastasiapoloshka-code/monochrome-user-management.git
 
 cd monochrome-user-management
-...### 9.2. Настройка окружения
+
+### 9.2. Настройка окружения
 
 Создать локальные файлы конфигурации:
 cp .env.example .env
@@ -226,15 +229,18 @@ cp backend/.env.example backend/.env
 docker compose up -d
 ...Проверить состояние контейнеров:
 docker compose ps
-...### 9.4. Установка Backend
+
+### 9.4. Установка Backend
 cd backend
 npm install
-...### 9.5. Подготовка базы данных
+
+### 9.5. Подготовка базы данных
 npx prisma migrate deploy
 npx prisma generate
-...### 9.6. Запуск Backend
+
+### 9.6. Запуск Backend
 npm run dev
-...API доступен по адресу:
+API доступен по адресу:
 
 http://localhost:3000
 
