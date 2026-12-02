@@ -61,27 +61,22 @@ MONOCHROME использует клиент-серверную архитект
 
 Общая схема взаимодействия компонентов:
 ```text
-              ПОЛЬЗОВАТЕЛЬ
-                   |
-                   v
-        FRONTEND (HTML/CSS/JS)
-                   |
-                   | REST API
-                   | HTTP / JSON
-                   v
-        BACKEND (Node.js/Express)
-                   |
-                   | Prisma ORM
-                   v
-             POSTGRESQL
-                   |
-                   v
-          ХРАНЕНИЕ ДАННЫХ
-
-          pgAdmin 4
-              |
-              v
-          PostgreSQL
+                          ПОЛЬЗОВАТЕЛЬ
+                         |
+                         v
+              FRONTEND (HTML/CSS/JS)
+                         |
+                         | HTTP / JSON
+                         | REST API
+                         v
+              BACKEND (Node.js/Express)
+                         |
+                         | Prisma ORM
+                         v
+                    POSTGRESQL
+                         ^
+                         |
+                      pgAdmin
 ```
 Frontend отвечает за отображение интерфейса и взаимодействие с пользователем.
 
@@ -459,17 +454,23 @@ pgAdmin предоставляет графический интерфейс д�
 - Username: задаётся через переменные окружения.
 
 ## 10.5. Запуск всех сервисов
-
-После подготовки переменных окружения достаточно выполнить одну команду:
+Запуск всех четырёх сервисов осуществляется одной командой:
+```bash
 docker compose up -d --build
-...Проверка состояния контейнеров:
+```
+Проверка состояния контейнеров:
+```bash
 docker compose ps
-...Просмотр логов:
+```
+Просмотр логов:
+```bash
 docker compose logs -f
-...Остановка сервисов:
+```
+Остановка сервисов:
+```bash
 docker compose down
-...Команда docker compose down не удаляет постоянное хранилище PostgreSQL.
-
+```
+Команда docker compose down останавливает и удаляет контейнеры, но сохраняет постоянное хранилище PostgreSQL.
 ---
 
 
@@ -486,16 +487,21 @@ docker compose down
 
 ## 11.2. Клонирование репозитория
 git clone https://github.com/anastasiapoloshka-code/monochrome-user-management.git
-
+```bash
 cd monochrome-user-management
+```
 
 ## 11.3. Настройка переменных окружения
 
 Создать корневой файл конфигурации:
+```bash
 cp .env.example .env
-...Создать конфигурацию Backend:
+```
+Создать конфигурацию Backend:
+```bash
 cp backend/.env.example backend/.env
-...Заполнить файлы собственными значениями.
+```
+Заполнить файлы собственными значениями.
 
 Необходимо указать:
 
@@ -514,16 +520,22 @@ cp backend/.env.example backend/.env
 vice-city-user-management_postgres_data
 
 На компьютере, где этот volume ещё не существует, его необходимо создать:
+```bash
 docker volume create vice-city-user-management_postgres_data
-...Это создаст пустое хранилище для новой установки. При первом запуске PostgreSQL инициализирует в нём базу данных.
+```
+Это создаст пустое хранилище для новой установки. При первом запуске PostgreSQL инициализирует в нём базу данных.
 
 ## 11.5. Запуск приложения
 
 В корневой папке проекта выполнить:
+```bash
 docker compose up -d --build
-...После запуска проверить контейнеры:
+```
+После запуска проверить контейнеры:
+```bash
 docker compose ps
-...Ожидается работа четырёх сервисов.
+```
+Ожидается работа четырёх сервисов.
 
 ## 11.6. Адреса сервисов
 

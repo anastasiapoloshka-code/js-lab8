@@ -1,7 +1,7 @@
 'use strict';
 
 // ==========================================
-// VICE CITY — FULL STACK APPLICATION
+// MONOCHROME — FULL STACK APPLICATION
 // FRONTEND + EXPRESS + POSTGRESQL
 // ==========================================
 
